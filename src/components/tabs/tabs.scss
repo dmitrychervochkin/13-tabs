@@ -1,0 +1,85 @@
+.tabs {
+    width: 100%;
+
+    &__container {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        border-bottom: 1px solid #a2a2a2;
+
+        &--item {
+            height: 100%;
+
+            padding: 8px 12px;
+            border-top-left-radius: 6px;
+            border-top-right-radius: 6px;
+            transition: background-color 0.2s, transform 0.2s ease;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+
+            &__delete-btn {
+                transition: color 0.2s;
+                &:hover {
+                    color: #a2a2a2;
+                }
+            }
+            &:active {
+                background-color: #dbdbdb;
+            }
+
+            &.bookmarklet {
+                border-top: 1px solid #a2a2a2;
+                border-left: 1px solid #a2a2a2;
+                border-right: 1px solid #a2a2a2;
+                background-color: #eee;
+
+                &:hover {
+                    cursor: pointer;
+                    background-color: #dbdbdb;
+                }
+
+                &.active {
+                    outline: 1px solid white;
+                    z-index: 10px;
+                    background-color: #ffffff;
+                }
+            }
+            &.switcher {
+                &.active {
+                    color: #9f00e9;
+                    border-bottom: 3px solid #9f00e9;
+                }
+                &:hover {
+                    cursor: pointer;
+                    color: #9f00e9;
+                }
+            }
+        }
+        &--add-btn {
+            background-color: #eee;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #a2a2a2;
+            border-radius: 6px;
+            padding: 3px;
+            transition: 0.2s;
+
+            &:hover {
+                cursor: pointer;
+                background-color: #dbdbdb;
+            }
+        }
+    }
+
+    &__content {
+        height: 300px;
+        width: 100%;
+        z-index: 10;
+        background-color: white;
+        padding: 20px 30px;
+        font-size: 30px;
+    }
+}
